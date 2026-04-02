@@ -1,0 +1,63 @@
+body{
+ margin: 0px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 300px 1fr 300px;
+    grid-template-rows: 150px 1fr 200px 160px;
+    grid-template-areas:
+        "header header header"
+        "menu main ad1"
+        "ad2 main ad1"
+        "footer footer footer";
+    height: 100vh;
+}
+
+.header {
+    grid-area: header;
+    background: blue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.menu{
+    grid-area: menu;
+    background: rgb(48, 71, 201);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.main{
+    grid-area: main;
+    background: rgb(75, 95, 206);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.ad1{
+    grid-area: ad1;
+    background: rgb(62, 83, 202);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.ad2{
+    grid-area:ad2;
+    background: rgb(62, 83, 202);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer {
+    grid-area: footer;
+    background: blue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
